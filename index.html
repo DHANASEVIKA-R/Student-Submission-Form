@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Admission Form</title>
+  <link rel="stylesheet" href="forms.css">
+  <style>
+    body {
+      font-size: 16px;
+    }
+    .top-right {
+            position: absolute;
+            top: 20px;     
+            right: 20px;   
+            width: 90px;  
+            height: auto;
+        }
+    h1 {
+      font-weight: bold; 
+      font-size: 24px;
+    }
+    label {
+      font-weight: bold;
+    }
+  </style>
+  <img src="C:\Users\mprcr\OneDrive\Desktop\MERN STACK\SKCET LOGO" class="top-right">
+</head>
+<body>
+  <center><h1>Student Admission Form</h1><br>
+<h2>SRI KRISHNA COLLEGE OF ENGINEERING AND TECHNOLOGY COIMBATORE</h2></center><br><br><hr>
+  <form action="resume.html" method="post">
+    <!-- Name -->
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Age -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" min="1" max="120"><br><br>
+
+    <!-- Gender -->
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+      <option value="">--Select--</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <!-- Department -->
+    <label for="department">Department:</label>
+    <input type="text" id="department" name="department" required><br><br>
+
+    <!-- Roll Number -->
+    <label for="roll">Roll Number:</label>
+    <input type="number" id="roll" name="roll"><br><br>
+
+    <!-- Class and Section -->
+    <label for="class">Class and Section:</label>
+    <input type="text" id="class" name="class" required><br><br>
+    <label for="department">Address:</label><br>
+    <textarea rows="5" cols="45"></textarea><br><br>
+    <!-- 10th Percentage -->
+    <label for="tenth">10th Percentage:</label>
+    <input type="number" id="tenth" name="tenth" min="1" max="100"><br><br>
+
+    <!-- 12th Percentage -->
+    <label for="twelfth">12th Percentage:</label>
+    <input type="number" id="twelfth" name="twelfth" min="1" max="100"><br><br>
+     <!-- Roll Number -->
+    <label for="number">Phone Number:</label>
+    <input type="number" id="roll" name="roll"><br><br>
+    <label>First Graduate:</label>
+            <input type="radio" name="FG">yes
+            <input type="radio" name="FG">no
+            <br><br>
+    <label>Government Qouta:</label>
+            <input type="radio" name="FG">yes
+            <input type="radio" name="FG">no
+            <br><br>
+    <!-- Submit -->
+    <input type="submit" value="Submit">
+  </form>
+  <br>
+  <table border="1" width="100%">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Year</th>
+                <th>Department</th>
+                <th>Section</th>
+            </tr>
+            <tr>
+                <td>john</td>
+                <td>john@example.com</td>
+                <td>I</td>
+                <td>CSE</td>
+                <td>D</td>
+            </tr><tr>
+                <td>alice</td>
+                <td>alice@example.com</td>
+                <td>I</td>
+                <td>IT</td>
+                <td>C</td>
+            </tr><tr>
+                <td>bob</td>
+                <td>bob@example.com</td>
+                <td>I</td>
+                <td>EEE</td>
+                <td>B</td>
+            </tr><tr>
+                <td>Daniel Radcliff</td>
+                <td>daniel123@example.com</td>
+                <td>I</td>
+                <td>ECE</td>
+                <td>A</td>
+            </tr>
+        </table>
+</body>
+</html>
